@@ -13,6 +13,12 @@ Este documento reúne lo confirmado en el relevamiento inicial: consultas y diag
 
 Propuesta manual inicial: WhatsApp continúa como canal de atención y la ficha conserva únicamente el resumen operativo y el próximo paso.
 
+## Priorización del primer piloto
+
+[Consultar la priorización del piloto 1](priorizacion_piloto_1.md)
+
+Propuesta inicial: lista operativa de trabajos con estado, próximo paso y ubicación física. Es una mejora de organización/digitalización; no requiere IA en la primera versión.
+
 ## Oportunidades iniciales
 1. Asistente para consultas de clientes.
 2. Guía de diagnóstico inicial.
