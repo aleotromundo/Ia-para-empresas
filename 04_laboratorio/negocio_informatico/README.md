@@ -62,5 +62,6 @@ Maqueta navegable con atajos y trabajos de ejemplo. El formulario de ingreso est
 
 1. [Esquema SQL inicial](supabase/001_esquema_inicial.sql): tablas, relaciones, índices y políticas RLS. Ejecutar primero en un proyecto Supabase vacío.
 2. [Migración 002 — permitir el estado inicial de ingreso](supabase/002_permitir_estado_ingresado.sql): ejecutar después del esquema inicial. Alinea la restricción de estados con el valor `ingresado` que ya usa el formulario del taller.
+3. [Migración 003 — actividad del asistente](supabase/003_actividad_asistente.sql): crea la tabla de eventos que utiliza el formulario al registrar un ingreso, con aislamiento por propietario mediante RLS.
 
 **Importante:** la migración fue incorporada al repositorio, pero todavía no fue ejecutada ni verificada contra el proyecto Supabase conectado. Probar primero y confirmar el resultado antes de registrar datos reales.
